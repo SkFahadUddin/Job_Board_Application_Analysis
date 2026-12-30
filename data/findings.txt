@@ -1,0 +1,13 @@
+11 columns,  all non null and str except three
+1206 row
+from the overview i can see multiple N/A values in days_to_reply column and many zeros in stipend column
+
+source column has 15 null values, days_to_reply has 256 null values, thus 271 in total
+
+6 duplicates in the application id
+
+print(datas.groupby('hired')['interviewed'].count())
+print(datas.groupby('shortlisted')['interviewed'].count())
+print(datas.groupby('source')['interviewed'].count())
+print(datas.groupby('work_mode')['interviewed'].count())
+print(datas.groupby('role_category')['interviewed'].count())
